@@ -1,0 +1,8 @@
+{# Lets visitors change their choice in Aikeedo's cookie banner #}
+{% if cookie_consent.enabled|default(false) %}
+	<footer class="mb-10 text-sm text-center text-content-dimmed">
+		<a href="#cookie-settings" class="hover:underline hover:text-content">
+			{{ dp__('theme', 'button', 'Cookie settings') }}
+		</a>
+	</footer>
+{% endif %}
