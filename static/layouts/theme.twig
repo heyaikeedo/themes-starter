@@ -32,6 +32,7 @@
 		{%- include "@theme/snippets/script-tags/body.twig" -%}
 
 		{% block template %}{% endblock %}
+		{% include "@theme/sections/footer.twig" %}
 
 		<script type="module" src="{{ '/src/js/index.js' | asset_url }}"></script>
 		{%- include "@theme/snippets/script-tags/end.twig" -%}
